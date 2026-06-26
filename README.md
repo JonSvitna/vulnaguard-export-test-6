@@ -1,2 +1,3 @@
-# vulnaguard-export-test-6
-Generated design system &amp; components from vulnaguard-website-creation-tool
+# Export test 6
+
+Verifies the owner-extraction bug fix. Safe to delete.
